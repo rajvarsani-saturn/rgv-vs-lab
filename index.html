@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RGB vs LAB Color Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <header>
+        <h1>RGB vs LAB Color Space Comparison</h1>
+        <p>Explore how colors appear differently in RGB and LAB color spaces</p>
+      </header>
+
+      <div class="palette-selector">
+        <button class="palette-btn active" data-palette="vibgyor">
+          VIBGYOR Palette
+        </button>
+        <button class="palette-btn" data-palette="saturn">
+          Saturn Brand Palette
+        </button>
+      </div>
+
+      <div class="comparison-container">
+        <div class="color-space rgb-space">
+          <h2>RGB Color Space</h2>
+          <div class="color-grid" id="rgb-grid"></div>
+          <div class="space-info">
+            <p>Device-dependent color model</p>
+            <p>Additive color mixing (Red, Green, Blue)</p>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="color-space lab-space">
+          <h2>LAB Color Space</h2>
+          <div class="color-grid" id="lab-grid"></div>
+          <div class="space-info">
+            <p>Perceptually uniform color space</p>
+            <p>L* (lightness), a* (green-red), b* (blue-yellow)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="color-details" id="color-details">
+        <h3>Color Details</h3>
+        <div class="details-content">
+          <p>Click on any color to see detailed RGB and LAB values</p>
+        </div>
+      </div>
+
+      <div class="visualization">
+        <h3>Color Distribution</h3>
+        <div class="viz-container">
+          <canvas id="rgb-viz" width="400" height="300"></canvas>
+          <canvas id="lab-viz" width="400" height="300"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
